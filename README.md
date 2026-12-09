@@ -348,6 +348,12 @@ predict_image(model, image_index=25, dataset=test_dataset)
 
 ### OUTPUT
 
+<img width="513" height="755" alt="Screenshot 2026-12-09 105138" src="https://github.com/user-attachments/assets/f0dbcc26-549e-4c84-836c-fb8ed883d37f" />
+
+<img width="503" height="767" alt="Screenshot 2026-12-09 105148" src="https://github.com/user-attachments/assets/d31c4a21-3023-4f28-9f64-0049eebaeccd" />
+
+
+
 ## Training Loss, Validation Loss Vs Iteration Plot
 
 <img width="878" height="720" alt="Screenshot 2026-11-03 140511" src="https://github.com/user-attachments/assets/4735af9a-ab6c-4930-be41-de9f61994938" />
